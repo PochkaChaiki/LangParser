@@ -89,7 +89,7 @@
     </ReBuildCommandLine>
     <CleanCommandLine>
     </CleanCommandLine>
-    <RemoteBuildCommandLine>make bld_cpp_code</RemoteBuildCommandLine>
+    <RemoteBuildCommandLine>make build</RemoteBuildCommandLine>
     <RemoteReBuildCommandLine>make rebuild</RemoteReBuildCommandLine>
     <RemoteCleanCommandLine>make clean</RemoteCleanCommandLine>
     <RemoteBuildOutputs>/home/user/projects/parser/lang-parser</RemoteBuildOutputs>
@@ -114,7 +114,6 @@
     <None Include="antlr4-parser\Lang.tokens" />
     <None Include="antlr4-parser\LangLexer.interp" />
     <None Include="antlr4-parser\LangLexer.tokens" />
-    <None Include="antlr4-parser\TextParser.g4" />
     <None Include="Makefile" />
   </ItemGroup>
   <ItemGroup>
@@ -362,11 +361,12 @@
     <ClCompile Include="antlr4-parser\LangBaseVisitor.cpp" />
     <ClCompile Include="antlr4-parser\LangLexer.cpp" />
     <ClCompile Include="antlr4-parser\LangListener.cpp" />
-    <ClCompile Include="antlr4-parser\LangMainParser.cpp" />
+    <ClCompile Include="antlr4-parser\LangLib.cpp" />
     <ClCompile Include="antlr4-parser\LangParser.cpp" />
     <ClCompile Include="antlr4-parser\LangVisitor.cpp" />
     <ClCompile Include="antlr4-parser\LangVisitorImpl.cpp" />
     <ClCompile Include="main.c" />
+    <ClCompile Include="tree2json.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\antlrcpp-ios\antlrcpp_ios.h" />
@@ -592,10 +592,12 @@
     <ClInclude Include="antlr4-parser\LangBaseVisitor.h" />
     <ClInclude Include="antlr4-parser\LangErrorListener.h" />
     <ClInclude Include="antlr4-parser\LangLexer.h" />
+    <ClInclude Include="antlr4-parser\LangLib.h" />
     <ClInclude Include="antlr4-parser\LangListener.h" />
     <ClInclude Include="antlr4-parser\LangParser.h" />
     <ClInclude Include="antlr4-parser\LangVisitor.h" />
     <ClInclude Include="antlr4-parser\LangVisitorImpl.h" />
+    <ClInclude Include="tree2json.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="antlr4-parser\antlr4-cpp-runtime\CMakeLists.txt" />

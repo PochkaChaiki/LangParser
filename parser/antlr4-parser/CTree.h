@@ -51,24 +51,30 @@ typedef enum NodeKind {
 } NodeKind;
 
 
-typedef struct ParseNode {
+typedef struct ParseNode ParseNode;
+
+// Define the struct using the typedef name (now in scope)
+struct ParseNode {
     const char* text;
     int ch_num;
     NodeKind kind;
-    ParseNode** children;
-} ParseNode;
+    ParseNode** children; 
+};
 
 
-typedef struct ErrorList {
+typedef struct ErrorList ErrorList;
+
+struct ErrorList{
     size_t num;
     const char** errors;
-} ErrorList;
+};
 
 
-typedef struct ParseResult {
+typedef struct ParseResult ParseResult;
+struct ParseResult {
     ParseNode* root;
     ErrorList* errors;
-} ParseResult;
+};
 
 
 

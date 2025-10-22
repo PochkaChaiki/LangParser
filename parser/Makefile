@@ -6,7 +6,7 @@ CFLAGS    = -g -O0 -Wall
 INCLUDES  = -I. -I/usr/local/include/antlr4-runtime  # adjust if needed
 
 # Linker flags (for C executable)
-LDFLAGS   = -pthread -ldl -lm
+LDFLAGS   = -lstdc++ -pthread -ldl -lm
 
 # ANTLR4 static library (already built separately)
 ANTLR4_LIB = /usr/local/lib/libantlr4-runtime.a
@@ -25,17 +25,18 @@ CPPSOURCES = antlr4-parser/LangLib.cpp \
 
 # Object files for C++ library
 CPPOBJECTS = $(CPPSOURCES:.cpp=.o)
+COBJECTS   = $(CSOURCES:.c=.o)
 
 # C source and object
-CSOURCES   = main.c
+CSOURCES   = main.c tree2json.c
 CEXE       = app
 
 # Library name
 LIBRARY    = liblangparser.a
 
 
-build:
-	$(CC) $(CFLAGS) -o $(CEXE) $(CSOURCES)
+build: $(CEXE)
+#	$(CC) $(CFLAGS) -o $(CEXE) $(CSOURCES)
 
 # Clean
 clean:
@@ -46,8 +47,14 @@ rebuild: clean build
 
 bld_cpp_code: $(LIBRARY)
 
+# Build the C executable, linking against the C++ library and ANTLR4
+$(CEXE): $(COBJECTS) $(LIBRARY)
+	$(CC) $(CFLAGS) -o $@ $^ $(ANTLR4_LIB) $(LDFLAGS) 
+
+# Build the C++ static library
 $(LIBRARY): $(CPPOBJECTS)
 	ar rcs $@ $^
+
 
 # Link
 # $(LIB_TARGET): $(OBJECTS)
@@ -57,6 +64,8 @@ $(LIBRARY): $(CPPOBJECTS)
 %.o: %.cpp
 	$(CXX) $(CXXFLAGS) $(INCLUDES) -c $< -o $@
 
+%.o: %.c
+	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
 
 
 bld_runtime:
