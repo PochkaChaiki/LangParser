@@ -1,0 +1,24 @@
+method main() : string
+var i: int;
+    s: string;
+    arr: array [] of array [,] of int;
+begin
+
+    i := 1 + 2 * 3;
+    s := "sd";
+    i := arr[0][1, 3*2+1];
+    (((arr)[0])[1]) := 3;
+    s := (t(arr[0])+1)*3;
+    i := 3 * (2 + 5&4);
+    i := -i + 1;
+    if i > 34^4&2 then
+        s := "Hellow,";
+    else
+        while i > 0 do
+        begin
+            s := s + "orld!";
+            i := i - 1;
+        end;
+    s := s + "\n\t\rLA\"";
+    return s;
+end;

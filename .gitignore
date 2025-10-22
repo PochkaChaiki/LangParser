@@ -1,0 +1,5 @@
+/.vs
+*/bin
+*/obj
+/parser/antlr4-parser/antlr4-cpp-runtime
+/parser/antlr4-parser/.antlr

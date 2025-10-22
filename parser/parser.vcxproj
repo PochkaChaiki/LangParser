@@ -1,0 +1,614 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|ARM">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM">
+      <Configuration>Release</Configuration>
+      <Platform>ARM</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|ARM64">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM64">
+      <Configuration>Release</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x86">
+      <Configuration>Debug</Configuration>
+      <Platform>x86</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x86">
+      <Configuration>Release</Configuration>
+      <Platform>x86</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{be1bc857-bc94-4f55-8b65-9687eb9346e9}</ProjectGuid>
+    <Keyword>Linux</Keyword>
+    <RootNamespace>parser</RootNamespace>
+    <MinimumVisualStudioVersion>15.0</MinimumVisualStudioVersion>
+    <ApplicationType>Linux</ApplicationType>
+    <ApplicationTypeRevision>1.0</ApplicationTypeRevision>
+    <TargetLinuxPlatform>Generic</TargetLinuxPlatform>
+    <LinuxProjectType>{FC1A4D80-50E9-41DA-9192-61C0DBAA00D2}</LinuxProjectType>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM'" Label="Configuration">
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x86'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x86'" Label="Configuration">
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="Configuration">
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <ConfigurationType>Makefile</ConfigurationType>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <BuildCommandLine>
+    </BuildCommandLine>
+    <ReBuildCommandLine>
+    </ReBuildCommandLine>
+    <CleanCommandLine>
+    </CleanCommandLine>
+    <RemoteBuildCommandLine>make bld_cpp_code</RemoteBuildCommandLine>
+    <RemoteReBuildCommandLine>make rebuild</RemoteReBuildCommandLine>
+    <RemoteCleanCommandLine>make clean</RemoteCleanCommandLine>
+    <RemoteBuildOutputs>/home/user/projects/parser/lang-parser</RemoteBuildOutputs>
+    <RemoteCCompileToolExe>gcc</RemoteCCompileToolExe>
+    <NMakeIncludeSearchPath>X:\projects\syssoftlab\parser\parser\antlr4-parser\antlr4-cpp-runtime\runtime\src;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="antlr4-parser\antlr4-cpp-runtime\deploy-macos.sh" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\deploy-source.sh" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\deploy-windows.cmd" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\README.md" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\antlr4_tests" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\antlr4_tests[1]_include.cmake" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\antlr4_tests[1]_tests.cmake" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\cmake_install.cmake" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\CTestTestfile.cmake" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\Makefile" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\docs\_layouts\default.html" />
+    <None Include="antlr4-parser\antlr4-cpp-runtime\VERSION" />
+    <None Include="antlr4-parser\Lang.g4" />
+    <None Include="antlr4-parser\Lang.interp" />
+    <None Include="antlr4-parser\Lang.tokens" />
+    <None Include="antlr4-parser\LangLexer.interp" />
+    <None Include="antlr4-parser\LangLexer.tokens" />
+    <None Include="antlr4-parser\TextParser.g4" />
+    <None Include="Makefile" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRErrorStrategy.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRFileStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRInputStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ActionTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\AmbiguityInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ArrayPredictionContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATN.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNConfig.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNConfigSet.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNDeserializationOptions.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNDeserializer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNSimulator.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNState.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNStateType.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\AtomTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ContextSensitivityInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionEventInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionState.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\EpsilonTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ErrorInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerActionExecutor.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerATNConfig.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerATNSimulator.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerChannelAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerCustomAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerIndexedCustomAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerModeAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerMoreAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerPopModeAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerPushModeAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerSkipAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerTypeAction.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LL1Analyzer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LookaheadEventInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\NotSetTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\OrderedATNConfigSet.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ParseInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ParserATNSimulator.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PrecedencePredicateTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredicateEvalInfo.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredicateTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextCache.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextMergeCache.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionMode.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ProfilingATNSimulator.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RangeTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RuleTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SemanticContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SetTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SingletonPredictionContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\StarLoopbackState.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\Transition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\TransitionType.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\WildcardTransition.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BailErrorStrategy.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BaseErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BufferedTokenStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CharStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonToken.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonTokenFactory.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonTokenStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ConsoleErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\DefaultErrorStrategy.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFA.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFASerializer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFAState.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\LexerDFASerializer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\DiagnosticErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Exceptions.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\FailedPredicateException.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\InputMismatchException.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\internal\Synchronization.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\InterpreterRuleContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\IntStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Lexer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\LexerInterpreter.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\LexerNoViableAltException.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ListTokenSource.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\InterpreterDataReader.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\Interval.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\IntervalSet.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\MurmurHash.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\Predicate.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\NoViableAltException.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Parser.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ParserInterpreter.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ParserRuleContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ProxyErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RecognitionException.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Recognizer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuleContext.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuleContextWithAltNum.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuntimeMetaData.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Any.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Arrays.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\CPPUtils.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\StringUtils.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Utf8.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Token.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenSource.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenStreamRewriter.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ErrorNodeImpl.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\IterativeParseTreeWalker.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTree.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeVisitor.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeWalker.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\Chunk.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreeMatch.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreePattern.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreePatternMatcher.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\RuleTagToken.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TagChunk.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TextChunk.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TokenTagToken.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\TerminalNodeImpl.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\Trees.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPath.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathLexer.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathLexerErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathRuleAnywhereElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathRuleElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathTokenAnywhereElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathTokenElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathWildcardAnywhereElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathWildcardElement.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\UnbufferedCharStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\UnbufferedTokenStream.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Vocabulary.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\WritableToken.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\tests\Utf8Test.cpp" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock-all.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock-cardinalities.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock-internal-utils.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock-matchers.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock-spec-builders.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\src\gmock_main.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-actions_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-cardinalities_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-function-mocker_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-internal-utils_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-matchers_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-more-actions_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-nice-strict_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-port_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-pp-string_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-pp_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock-spec-builders_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_all_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_ex_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_leak_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_link2_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_link_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_output_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_stress_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample1.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample10_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample1_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample2.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample2_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample3_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample4.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample4_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample5_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample6_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample7_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample8_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample9_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-all.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-death-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-filepath.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-matchers.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-port.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-printers.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-test-part.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-typed-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest_main.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-break-on-failure-unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-catch-exceptions-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-color-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-death-test-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-death-test_ex_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-env-var-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-failfast-unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-filepath-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-filter-unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-global-environment-unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-list-tests-unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-listener-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-message-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-options-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-output-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-param-test-invalid-name1-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-param-test-invalid-name2-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-param-test-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-param-test2-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-port-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-printers-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-setuptestsuite-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-shuffle-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-test-part-test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-throw-on-failure-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-uninitialized-test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest-typed-test2_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest-typed-test_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest-unittest-api_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_all_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_assert_by_exception_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_environment_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_help_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_list_output_unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_main_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_no_test_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_pred_impl_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_premature_exit_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_prod_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_repeat_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_skip_in_environment_setup_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_skip_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_sole_header_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_stress_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_testbridge_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_test_macro_stack_footprint_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_throw_on_failure_ex_test.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_unittest.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_xml_outfile1_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_xml_outfile2_test_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest_xml_output_unittest_.cc" />
+    <ClCompile Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\production.cc" />
+    <ClCompile Include="antlr4-parser\CTree.cpp" />
+    <ClCompile Include="antlr4-parser\LangErrorListener.cpp" />
+    <ClCompile Include="antlr4-parser\LangBaseListener.cpp" />
+    <ClCompile Include="antlr4-parser\LangBaseVisitor.cpp" />
+    <ClCompile Include="antlr4-parser\LangLexer.cpp" />
+    <ClCompile Include="antlr4-parser\LangListener.cpp" />
+    <ClCompile Include="antlr4-parser\LangMainParser.cpp" />
+    <ClCompile Include="antlr4-parser\LangParser.cpp" />
+    <ClCompile Include="antlr4-parser\LangVisitor.cpp" />
+    <ClCompile Include="antlr4-parser\LangVisitorImpl.cpp" />
+    <ClCompile Include="main.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\antlrcpp-ios\antlrcpp_ios.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\antlr4-common.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRErrorStrategy.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRFileStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ANTLRInputStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ActionTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\AmbiguityInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ArrayPredictionContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATN.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNConfig.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNConfigSet.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNDeserializationOptions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNDeserializer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNSimulator.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNStateType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ATNType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\AtomTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\BasicBlockStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\BasicState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\BlockEndState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\BlockStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ContextSensitivityInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionEventInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\DecisionState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\EpsilonTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ErrorInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\HashUtils.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerActionExecutor.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerActionType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerATNConfig.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerATNSimulator.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerChannelAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerCustomAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerIndexedCustomAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerModeAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerMoreAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerPopModeAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerPushModeAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerSkipAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LexerTypeAction.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LL1Analyzer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LookaheadEventInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\LoopEndState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\NotSetTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\OrderedATNConfigSet.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ParseInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ParserATNSimulator.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ParserATNSimulatorOptions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PlusBlockStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PlusLoopbackState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PrecedencePredicateTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredicateEvalInfo.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredicateTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextCache.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextMergeCache.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextMergeCacheOptions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionContextType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\PredictionMode.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\ProfilingATNSimulator.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RangeTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RuleStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RuleStopState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\RuleTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SemanticContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SemanticContextType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SerializedATNView.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SetTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\SingletonPredictionContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\StarBlockStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\StarLoopbackState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\StarLoopEntryState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\TokensStartState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\Transition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\TransitionType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\atn\WildcardTransition.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BailErrorStrategy.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BaseErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\BufferedTokenStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CharStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonToken.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonTokenFactory.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\CommonTokenStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ConsoleErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\DefaultErrorStrategy.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFA.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFASerializer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\DFAState.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\dfa\LexerDFASerializer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\DiagnosticErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Exceptions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\FailedPredicateException.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\FlatHashMap.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\FlatHashSet.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\InputMismatchException.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\internal\Synchronization.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\InterpreterRuleContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\IntStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Lexer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\LexerInterpreter.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\LexerNoViableAltException.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ListTokenSource.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\InterpreterDataReader.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\Interval.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\IntervalSet.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\MurmurHash.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\misc\Predicate.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\NoViableAltException.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Parser.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ParserInterpreter.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ParserRuleContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\ProxyErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RecognitionException.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Recognizer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuleContext.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuleContextWithAltNum.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\RuntimeMetaData.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Any.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Arrays.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\BitSet.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Casts.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\CPPUtils.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Declarations.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\StringUtils.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Unicode.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\support\Utf8.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Token.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenFactory.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenSource.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\TokenStreamRewriter.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\AbstractParseTreeVisitor.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ErrorNode.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ErrorNodeImpl.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\IterativeParseTreeWalker.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTree.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeProperty.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeType.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeVisitor.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\ParseTreeWalker.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\Chunk.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreeMatch.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreePattern.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\ParseTreePatternMatcher.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\RuleTagToken.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TagChunk.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TextChunk.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\pattern\TokenTagToken.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\TerminalNode.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\TerminalNodeImpl.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\Trees.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPath.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathLexer.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathLexerErrorListener.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathRuleAnywhereElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathRuleElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathTokenAnywhereElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathTokenElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathWildcardAnywhereElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\tree\xpath\XPathWildcardElement.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\UnbufferedCharStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\UnbufferedTokenStream.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Version.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\Vocabulary.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\src\WritableToken.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-actions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-cardinalities.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-function-mocker.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-matchers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-more-actions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-more-matchers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-nice-strict.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock-spec-builders.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\gmock.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\custom\gmock-generated-actions.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\custom\gmock-matchers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\custom\gmock-port.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\gmock-internal-utils.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\gmock-port.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\include\gmock\internal\gmock-pp.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googlemock\test\gmock_link_test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-death-test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-matchers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-message.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-param-test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-printers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-spi.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-test-part.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest-typed-test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest_pred_impl.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\gtest_prod.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\custom\gtest-port.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\custom\gtest-printers.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\custom\gtest.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-death-test-internal.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-filepath.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-internal.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-param-util.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-port-arch.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-port.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-string.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\include\gtest\internal\gtest-type-util.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\prime_tables.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample1.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample2.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample3-inl.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\samples\sample4.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\src\gtest-internal-inl.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\googletest-param-test-test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\gtest-typed-test_test.h" />
+    <ClInclude Include="antlr4-parser\antlr4-cpp-runtime\runtime\_deps\googletest-src\googletest\test\production.h" />
+    <ClInclude Include="antlr4-parser\CTree.h" />
+    <ClInclude Include="antlr4-parser\LangBaseListener.h" />
+    <ClInclude Include="antlr4-parser\LangBaseVisitor.h" />
+    <ClInclude Include="antlr4-parser\LangErrorListener.h" />
+    <ClInclude Include="antlr4-parser\LangLexer.h" />
+    <ClInclude Include="antlr4-parser\LangListener.h" />
+    <ClInclude Include="antlr4-parser\LangParser.h" />
+    <ClInclude Include="antlr4-parser\LangVisitor.h" />
+    <ClInclude Include="antlr4-parser\LangVisitorImpl.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="antlr4-parser\antlr4-cpp-runtime\CMakeLists.txt" />
+    <Text Include="antlr4-parser\antlr4-cpp-runtime\LICENSE.txt" />
+    <Text Include="antlr4-parser\antlr4-cpp-runtime\runtime\CMakeCache.txt" />
+    <Text Include="antlr4-parser\antlr4-cpp-runtime\runtime\CMakeLists.txt" />
+    <Text Include="antlr4-parser\sample.txt" />
+  </ItemGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <CppLanguageStandard>c++17</CppLanguageStandard>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
